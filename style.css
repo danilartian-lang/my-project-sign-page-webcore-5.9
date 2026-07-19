@@ -1,0 +1,232 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Barlow";
+    src: url(./fonts/Barlow-Regular.woff2) format(woff2); 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #eff6ff;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    font-family: "Barlow";
+}
+
+.main-info  {
+    display: flex;
+    background-size: auto;
+    justify-self: center;
+    align-items: center;
+    background-color: #ffffff;
+    margin: 250px 150px 250px 150px;
+}
+
+
+.background-style {
+    background-image: url(bg.jpg);
+    background-size: cover;
+    width: 800px;
+    height: 900px;
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    top: 40px;
+    left: 60px;
+    width: 150px;
+}
+
+.soc-web {
+    margin-left: 70px;
+    margin-top: -80px;
+    width: 650px;
+    height: 800px;
+}
+
+
+.register {
+    padding: 20px 40px 10px 12px;
+    margin-right: 50px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+
+.icon   {
+    width: 24px;
+    height: 24px;
+}
+
+.soc-button {
+    padding-left: 20px;
+}
+
+#register-fb {
+    background-color: #255A9B;
+}
+
+#register-in {
+    background-color: #0076B6;
+}
+
+h4 {
+    position: relative;
+    text-align: center;
+    font-weight: normal;
+    margin-right: 60px;
+    margin-top: 60px;
+}
+
+h4 > span {
+    margin: 4px;
+    font-size: 16px;
+}
+
+h4 > span::after, 
+h4 > span::before {
+    content: " ";
+    position: absolute;
+    width: 20%;
+    border-top: 2px solid #d1dbe7bd;
+    margin-top: 12px;
+}
+
+h4 > span::before {
+    margin-left: -22%;
+}
+
+h4 > span::after {
+    margin-left: 2%;
+}
+
+form {
+    margin-top: 50px;
+    position: relative;
+}
+
+.email {
+    position:absolute;
+    left: 20px;
+    top: 6px;
+}
+
+.phone  {
+    position: absolute;
+    left: 345px;
+    top: 6px;
+}
+
+.phone, .email {
+    color: #AFAFAF;
+}
+
+h1, h2 {
+    margin-top: 60px;
+    margin-bottom: 0px;
+    font-weight: 500;
+    color: #7B8A92;
+}
+
+p {
+    color: #96A5B1;
+    margin-top: 10px;
+    margin-bottom: 60px;
+}
+
+input.input-box {
+    width: 15em;
+    height: 60px;
+    margin-right: 50px;
+    border: solid #EEEEEE;
+    padding-top: 25px;
+    padding-left: 18px;
+    font-size: 18px;
+}
+
+input.input-box:focus {
+    border-left: 3px solid #3698FB;
+    outline: none;
+}
+
+p.help {
+    box-shadow: 0px 2px 12px 2px #e4e4e4;
+    width: 290px;
+    padding: 5px 5px 10px 8px;
+    text-align:start;
+    margin-bottom: 0px;
+}
+
+#clue-individual[role="tooltip"] {
+    visibility: hidden;
+    position: absolute;
+}
+
+#clue-business[role="tooltip"] {
+    visibility: hidden;
+    position: absolute;
+    left: 6rem;
+}
+
+#clue-ira[role="tooltip"] {
+    visibility: hidden;
+    position: absolute;
+    left: 15rem;
+}
+
+#clue-trust[role="tooltip"] {
+    visibility: hidden;
+    position: absolute;
+    left: 20rem;
+}
+
+[aria-describedby]:hover,
+[aria-describedby]:focus {
+    position: relative;
+}
+
+[aria-describedby]:hover + #clue-individual[role="tooltip"],
+[aria-describedby]:focus + #clue-individual[role="tooltip"],
+[aria-describedby]:hover + #clue-business[role="tooltip"],
+[aria-describedby]:focus + #clue-business[role="tooltip"],
+[aria-describedby]:hover + #clue-ira[role="tooltip"],
+[aria-describedby]:focus + #clue-ira[role="tooltip"],
+[aria-describedby]:hover + #clue-trust[role="tooltip"],
+[aria-describedby]:focus + #clue-trust[role="tooltip"] {
+    visibility: visible;
+}
+
+
+.help-info {
+    margin-right: 50px;
+}
+
+.checkbox {
+    margin-top: 100px;
+    display: flex;
+}
+
+button {
+    margin-top: 50px;
+    width: 250px;
+    height: 50px;
+    border-radius: 5px;
+    border: 0px;
+    color: #ffffff;
+    background-color: #3698FB;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.checkbox p {
+    color: #96A5B1;
+    margin: 0;
+    padding-left: 5px;
+}
