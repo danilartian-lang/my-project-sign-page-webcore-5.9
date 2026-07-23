@@ -22,10 +22,9 @@ body {
 .main-info  {
     display: flex;
     background-size: auto;
-    justify-self: center;
+    justify-content: center;
     align-items: center;
     background-color: #ffffff;
-    margin: 250px 150px 250px 150px;
 }
 
 
